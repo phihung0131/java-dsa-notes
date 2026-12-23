@@ -2,7 +2,7 @@
 
 Notes on Java, Spring, data structures and algorithms, plus English listening practice. Most notes are in Vietnamese.
 
-**Read online:** [phihung0131.github.io/study-v2](https://phihung0131.github.io/study-v2/)
+**Read online:** [phihung0131.github.io/java-dsa-notes](https://phihung0131.github.io/java-dsa-notes/)
 
 | Folder | Contents |
 |---|---|
