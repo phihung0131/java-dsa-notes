@@ -1,17 +1,17 @@
 # Study Notes
 
-Ghi chú tự học Java, Spring, cấu trúc dữ liệu và giải thuật, và luyện nghe tiếng Anh.
+Notes on Java, Spring, data structures and algorithms, plus English listening practice. Most notes are in Vietnamese.
 
-**Đọc trên web:** [phihung0131.github.io/study-v2](https://phihung0131.github.io/study-v2/)
+**Read online:** [phihung0131.github.io/study-v2](https://phihung0131.github.io/study-v2/)
 
-| Thư mục | Nội dung |
+| Folder | Contents |
 |---|---|
-| `html/Java Core/` | JVM, OOP, Collections, Exception, Concurrency, IO, Java 8+ |
-| `html/DSA/` | Bài Top 150 Interview |
-| `html/study4/` | Luyện nghe tiếng Anh |
-| `markdown/` | Ghi chú gốc dạng Markdown (DSA, Java, Spring) |
+| `html/Java Core/` | JVM, OOP, collections, exceptions, concurrency, IO, Java 8+ |
+| `html/DSA/` | Top 150 Interview problems |
+| `html/study4/` | English listening practice |
+| `markdown/` | Source notes in Markdown (DSA, Java, Spring) |
 
-Sau khi thêm file HTML, tạo lại trang mục lục:
+After adding HTML files, rebuild the index page:
 
 ```sh
 python generate_index.py
